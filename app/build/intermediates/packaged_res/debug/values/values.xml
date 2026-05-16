@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Tic Tac Toe Advanced</string>
+    <string name="current_player">Current Player</string>
+    <string name="draw">IT\'S A DRAW!</string>
+    <string name="game_title">TIC TAC TOE</string>
+    <string name="moves">Moves</string>
+    <string name="new_game">NEW GAME</string>
+    <string name="o_wins">O WINS!</string>
+    <string name="remove_element">Remove Random Element</string>
+    <string name="subtitle">Advanced Edition</string>
+    <string name="swap_positions">Swap Random Positions</string>
+    <string name="x_wins">X WINS!</string>
+</resources>
